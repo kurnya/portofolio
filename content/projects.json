@@ -1,5 +1,171 @@
 [
   {
+    "id": "xmxbddehj7djb",
+    "title": "pixpack",
+    "eyebrow": "program app",
+    "category": "desktop",
+    "status": "Open Source",
+    "highlight": "Aplikasi desktop Windows untuk konversi gambar, hapus latar, dan upscale AI. Semua diproses lokal di komputer.",
+    "description": "Pixpack adalah aplikasi desktop Windows untuk mengelola dan memproses gambar dalam satu tempat. Saya membuatnya karena alur kerja gambar sehari-hari (konversi format, hapus latar, memperbesar resolusi, merapikan folder proyek) biasanya terpecah di banyak situs dan aplikasi, dan sering mengharuskan mengunggah gambar ke server pihak ketiga.\n\nFitur utama:\n• Konversi batch ke WebP, JPG, PNG, BMP, dan ICO, dengan pengaturan kualitas, lebar maksimum, dan folder tujuan. Pemrosesan paralel di Rust.\n• Hapus latar belakang memakai model AI (U²-Net dan IS-Net via ONNX Runtime) yang berjalan sepenuhnya di komputer pengguna.\n• Upscale 2×, 4×, 8×, 2K, dan 4K dengan Real-ESRGAN di GPU (Vulkan), otomatis beralih ke CPU bila GPU gagal.\n• Pengelola folder proyek: scan, buat, ganti nama, pindah antar-drive, dan hapus ke Recycle Bin, plus integrasi Google Drive for desktop.\n\nTeknologi: Tauri 2 dan Rust untuk mesin (rayon, image, fast_image_resize, ort, trash), antarmuka web dengan Vite dan TypeScript, dikemas sebagai installer NSIS dan MSI.\n\nKeputusan teknis: model AI hanya yang berlisensi permisif (Apache-2.0), model besar diunduh saat pertama dipakai dan diverifikasi checksum-nya, dan semua proses berjalan offline setelah unduhan awal. Proyek ini open source dengan lisensi MIT.",
+    "impact": "Gambar pengguna tidak pernah meninggalkan komputer, sehingga aman untuk aset pribadi atau klien. Satu aplikasi menggantikan beberapa layanan web terpisah, dan pemrosesan batch paralel di Rust mempercepat konversi banyak berkas sekaligus.",
+    "note": "Open source (MIT). Proyek pribadi, v0.1.0, khusus Windows 10/11 (membutuhkan WebView2).",
+    "tags": [
+      "TypeScript",
+      "Tauri 2",
+      "Rust",
+      "Vite",
+      "ONNX Runtime",
+      "Real-ESRGAN"
+    ],
+    "links": [
+      {
+        "label": "Github",
+        "href": "https://github.com/kurnya/pixpack.git"
+      },
+      {
+        "label": "Download ",
+        "href": "https://github.com/kurnya/pixpack/releases"
+      }
+    ],
+    "gallery": [
+      "images/projects/1-101fa7.webp",
+      "images/projects/3-b3dce4.webp",
+      "images/projects/2-07fd2d.webp"
+    ],
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "p9",
+    "title": "Rahsa",
+    "category": "desktop",
+    "status": "Release Tersedia",
+    "eyebrow": "Password Manager",
+    "highlight": "Password manager lokal untuk Windows + Chrome dengan login satu klik.",
+    "description": "Rahsa adalah password manager lokal untuk Windows dan Chrome, dibangun dengan Tauri 2 (Rust + React) dan ekstensi Chrome Manifest V3. Vault dienkripsi dengan Argon2id + XChaCha20-Poly1305, mendukung banyak akun per situs, tombol Masuk yang otomatis mengisi dan login, ganti akun otomatis, generator password, backup terenkripsi, serta kunci otomatis. Password hanya diisi di alamat https yang terdaftar persis sehingga tahan phishing, tanpa server, cloud, maupun kode jaringan.",
+    "impact": "Mempercepat login ke sistem dengan banyak akun per situs, misalnya web kampus atau kantor, tanpa menyimpan password di catatan atau Excel.",
+    "note": "",
+    "tags": [
+      "Rust",
+      "Tauri",
+      "React",
+      "TypeScript",
+      "Chrome Extension",
+      "Kriptografi"
+    ],
+    "links": [
+      {
+        "label": "Download",
+        "href": "https://github.com/kurnya/Rahsa/releases/latest"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/Rahsa"
+      }
+    ],
+    "gallery": [
+      "images/Rahsa/main-dark.png",
+      "images/Rahsa/main-light.png",
+      "images/Rahsa/card-menu.png",
+      "images/Rahsa/settings.png"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "p11",
+    "title": "Localix",
+    "category": "desktop",
+    "status": "Release Tersedia",
+    "eyebrow": "Desktop App",
+    "highlight": "Manajer server lokal Windows dengan dashboard status yang terpusat dan rapi.",
+    "description": "Localix adalah aplikasi desktop Windows untuk mengelola server lokal dengan kontrol Apache dan MySQL. Fitur utamanya mencakup dashboard status, pemindaian project, Virtual Host, dan log viewer.",
+    "impact": "Menyatukan kontrol server lokal ke satu dashboard agar proses menjalankan project lokal lebih cepat dan terpantau.",
+    "note": "",
+    "tags": [
+      "Desktop App",
+      "Local Server",
+      "Apache",
+      "MySQL",
+      "PHP"
+    ],
+    "links": [
+      {
+        "label": "Download",
+        "href": "https://github.com/kurnya/Localix/releases"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/Localix"
+      }
+    ],
+    "gallery": [
+      "images/projects/1-a3a9a9.webp",
+      "images/projects/3-dd8cd6.webp",
+      "images/projects/2-31229d.webp",
+      "images/projects/4-9b42e8.webp",
+      "images/projects/5-d14b22.webp"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "p12",
+    "title": "Klinik Billing System",
+    "category": "internal",
+    "status": "Server Lokal",
+    "eyebrow": "Full System",
+    "highlight": "Sistem klinik lengkap dengan tampilan yang siap ditinjau melalui galeri.",
+    "description": "Sistem informasi klinik untuk manajemen data pasien, rekam medis, dan billing. Fitur lengkapnya mendukung kebutuhan operasional klinik sehari-hari.",
+    "impact": "Merapikan alur data pasien, rekam medis, dan billing dalam satu sistem yang bisa ditinjau lewat galeri.",
+    "note": "Aplikasi berjalan di lokal server. Screenshot ditampilkan di galeri proyek.",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Tailwind CSS"
+    ],
+    "links": [],
+    "gallery": [
+      "images/clinic/Cuplikan layar 2026-03-15 194358.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194412.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194446.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194458.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194511.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194538.png"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "p1",
+    "title": "Fintrack",
+    "category": "internal",
+    "status": "Server Lokal",
+    "eyebrow": "Sistem Internal",
+    "highlight": "Aplikasi internal untuk pencatatan uang keluar perusahaan secara terstruktur.",
+    "description": "Fintrack adalah aplikasi Laravel + TailwindCSS untuk pencatatan uang keluar perusahaan, histori transaksi, dan laporan kas keluar. Aplikasi ini berjalan di jaringan internal customer sehingga akses publik tidak tersedia.",
+    "impact": "Membantu pencatatan kas keluar internal agar transaksi, histori, dan laporan lebih mudah ditelusuri oleh admin.",
+    "note": "Aplikasi hanya dapat diakses melalui jaringan internal customer.",
+    "tags": [
+      "Laravel",
+      "Tailwind CSS",
+      "MySQL",
+      "Internal App"
+    ],
+    "links": [],
+    "gallery": [
+      "images/Fintrack/Fintrack (1).png",
+      "images/Fintrack/Fintrack (2).png",
+      "images/Fintrack/Fintrack (3).png",
+      "images/Fintrack/Fintrack (4).png",
+      "images/Fintrack/Fintrack (5).png",
+      "images/Fintrack/Fintrack (6).png"
+    ],
+    "featured": false,
+    "published": true
+  },
+  {
     "id": "p2",
     "title": "Website Monitoring Cuaca",
     "category": "web",
@@ -184,172 +350,6 @@
       }
     ],
     "gallery": [],
-    "featured": false,
-    "published": true
-  },
-  {
-    "id": "xmxbddehj7djb",
-    "title": "pixpack",
-    "eyebrow": "program app",
-    "category": "desktop",
-    "status": "Open Source",
-    "highlight": "Aplikasi desktop Windows untuk konversi gambar, hapus latar, dan upscale AI. Semua diproses lokal di komputer.",
-    "description": "Pixpack adalah aplikasi desktop Windows untuk mengelola dan memproses gambar dalam satu tempat. Saya membuatnya karena alur kerja gambar sehari-hari (konversi format, hapus latar, memperbesar resolusi, merapikan folder proyek) biasanya terpecah di banyak situs dan aplikasi, dan sering mengharuskan mengunggah gambar ke server pihak ketiga.\n\nFitur utama:\n• Konversi batch ke WebP, JPG, PNG, BMP, dan ICO, dengan pengaturan kualitas, lebar maksimum, dan folder tujuan. Pemrosesan paralel di Rust.\n• Hapus latar belakang memakai model AI (U²-Net dan IS-Net via ONNX Runtime) yang berjalan sepenuhnya di komputer pengguna.\n• Upscale 2×, 4×, 8×, 2K, dan 4K dengan Real-ESRGAN di GPU (Vulkan), otomatis beralih ke CPU bila GPU gagal.\n• Pengelola folder proyek: scan, buat, ganti nama, pindah antar-drive, dan hapus ke Recycle Bin, plus integrasi Google Drive for desktop.\n\nTeknologi: Tauri 2 dan Rust untuk mesin (rayon, image, fast_image_resize, ort, trash), antarmuka web dengan Vite dan TypeScript, dikemas sebagai installer NSIS dan MSI.\n\nKeputusan teknis: model AI hanya yang berlisensi permisif (Apache-2.0), model besar diunduh saat pertama dipakai dan diverifikasi checksum-nya, dan semua proses berjalan offline setelah unduhan awal. Proyek ini open source dengan lisensi MIT.",
-    "impact": "Gambar pengguna tidak pernah meninggalkan komputer, sehingga aman untuk aset pribadi atau klien. Satu aplikasi menggantikan beberapa layanan web terpisah, dan pemrosesan batch paralel di Rust mempercepat konversi banyak berkas sekaligus.",
-    "note": "Open source (MIT). Proyek pribadi, v0.1.0, khusus Windows 10/11 (membutuhkan WebView2).",
-    "tags": [
-      "TypeScript",
-      "Tauri 2",
-      "Rust",
-      "Vite",
-      "ONNX Runtime",
-      "Real-ESRGAN"
-    ],
-    "links": [
-      {
-        "label": "Github",
-        "href": "https://github.com/kurnya/pixpack.git"
-      },
-      {
-        "label": "Download ",
-        "href": "https://github.com/kurnya/pixpack/releases"
-      }
-    ],
-    "gallery": [
-      "images/projects/1-101fa7.webp",
-      "images/projects/3-b3dce4.webp",
-      "images/projects/2-07fd2d.webp"
-    ],
-    "published": true,
-    "featured": true
-  },
-  {
-    "id": "p9",
-    "title": "Rahsa",
-    "category": "desktop",
-    "status": "Release Tersedia",
-    "eyebrow": "Password Manager",
-    "highlight": "Password manager lokal untuk Windows + Chrome dengan login satu klik.",
-    "description": "Rahsa adalah password manager lokal untuk Windows dan Chrome, dibangun dengan Tauri 2 (Rust + React) dan ekstensi Chrome Manifest V3. Vault dienkripsi dengan Argon2id + XChaCha20-Poly1305, mendukung banyak akun per situs, tombol Masuk yang otomatis mengisi dan login, ganti akun otomatis, generator password, backup terenkripsi, serta kunci otomatis. Password hanya diisi di alamat https yang terdaftar persis sehingga tahan phishing, tanpa server, cloud, maupun kode jaringan.",
-    "impact": "Mempercepat login ke sistem dengan banyak akun per situs, misalnya web kampus atau kantor, tanpa menyimpan password di catatan atau Excel.",
-    "note": "",
-    "tags": [
-      "Rust",
-      "Tauri",
-      "React",
-      "TypeScript",
-      "Chrome Extension",
-      "Kriptografi"
-    ],
-    "links": [
-      {
-        "label": "Download",
-        "href": "https://github.com/kurnya/Rahsa/releases/latest"
-      },
-      {
-        "label": "Source Code",
-        "href": "https://github.com/kurnya/Rahsa"
-      }
-    ],
-    "gallery": [
-      "images/Rahsa/main-dark.png",
-      "images/Rahsa/main-light.png",
-      "images/Rahsa/card-menu.png",
-      "images/Rahsa/settings.png"
-    ],
-    "featured": true,
-    "published": true
-  },
-  {
-    "id": "p11",
-    "title": "Localix",
-    "category": "desktop",
-    "status": "Release Tersedia",
-    "eyebrow": "Desktop App",
-    "highlight": "Manajer server lokal Windows dengan dashboard status yang terpusat dan rapi.",
-    "description": "Localix adalah aplikasi desktop Windows untuk mengelola server lokal dengan kontrol Apache dan MySQL. Fitur utamanya mencakup dashboard status, pemindaian project, Virtual Host, dan log viewer.",
-    "impact": "Menyatukan kontrol server lokal ke satu dashboard agar proses menjalankan project lokal lebih cepat dan terpantau.",
-    "note": "",
-    "tags": [
-      "Desktop App",
-      "Local Server",
-      "Apache",
-      "MySQL",
-      "PHP"
-    ],
-    "links": [
-      {
-        "label": "Download",
-        "href": "https://github.com/kurnya/Localix/releases"
-      },
-      {
-        "label": "Source Code",
-        "href": "https://github.com/kurnya/Localix"
-      }
-    ],
-    "gallery": [
-      "images/projects/1-a3a9a9.webp",
-      "images/projects/3-dd8cd6.webp",
-      "images/projects/2-31229d.webp",
-      "images/projects/4-9b42e8.webp",
-      "images/projects/5-d14b22.webp"
-    ],
-    "featured": true,
-    "published": true
-  },
-  {
-    "id": "p12",
-    "title": "Klinik Billing System",
-    "category": "internal",
-    "status": "Server Lokal",
-    "eyebrow": "Full System",
-    "highlight": "Sistem klinik lengkap dengan tampilan yang siap ditinjau melalui galeri.",
-    "description": "Sistem informasi klinik untuk manajemen data pasien, rekam medis, dan billing. Fitur lengkapnya mendukung kebutuhan operasional klinik sehari-hari.",
-    "impact": "Merapikan alur data pasien, rekam medis, dan billing dalam satu sistem yang bisa ditinjau lewat galeri.",
-    "note": "Aplikasi berjalan di lokal server. Screenshot ditampilkan di galeri proyek.",
-    "tags": [
-      "Laravel",
-      "PHP",
-      "MySQL",
-      "Tailwind CSS"
-    ],
-    "links": [],
-    "gallery": [
-      "images/clinic/Cuplikan layar 2026-03-15 194358.png",
-      "images/clinic/Cuplikan layar 2026-03-15 194412.png",
-      "images/clinic/Cuplikan layar 2026-03-15 194446.png",
-      "images/clinic/Cuplikan layar 2026-03-15 194458.png",
-      "images/clinic/Cuplikan layar 2026-03-15 194511.png",
-      "images/clinic/Cuplikan layar 2026-03-15 194538.png"
-    ],
-    "featured": true,
-    "published": true
-  },
-  {
-    "id": "p1",
-    "title": "Fintrack",
-    "category": "internal",
-    "status": "Server Lokal",
-    "eyebrow": "Sistem Internal",
-    "highlight": "Aplikasi internal untuk pencatatan uang keluar perusahaan secara terstruktur.",
-    "description": "Fintrack adalah aplikasi Laravel + TailwindCSS untuk pencatatan uang keluar perusahaan, histori transaksi, dan laporan kas keluar. Aplikasi ini berjalan di jaringan internal customer sehingga akses publik tidak tersedia.",
-    "impact": "Membantu pencatatan kas keluar internal agar transaksi, histori, dan laporan lebih mudah ditelusuri oleh admin.",
-    "note": "Aplikasi hanya dapat diakses melalui jaringan internal customer.",
-    "tags": [
-      "Laravel",
-      "Tailwind CSS",
-      "MySQL",
-      "Internal App"
-    ],
-    "links": [],
-    "gallery": [
-      "images/Fintrack/Fintrack (1).png",
-      "images/Fintrack/Fintrack (2).png",
-      "images/Fintrack/Fintrack (3).png",
-      "images/Fintrack/Fintrack (4).png",
-      "images/Fintrack/Fintrack (5).png",
-      "images/Fintrack/Fintrack (6).png"
-    ],
     "featured": false,
     "published": true
   },
