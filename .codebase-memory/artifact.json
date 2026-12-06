@@ -1,11 +1,11 @@
 {
     "schema_version": 2,
-    "commit": "65851d775db1fcc5e16f9f09a286409da5f384bc",
-    "indexed_at": "2026-12-06T04:20:22Z",
+    "commit": "9bb18a47de254c2cb3e137b0e73071b1b03e00c1",
+    "indexed_at": "2026-12-06T04:33:49Z",
     "project": "D-01Projek-DEV-portofolio",
     "nodes": 3413,
     "edges": 15844,
     "original_size": 15728640,
-    "compressed_size": 2324771,
+    "compressed_size": 2312402,
     "compression_level": 3
 }

@@ -21,6 +21,8 @@ pnpm-lock.yaml
 .DS_Store
 Thumbs.db
 
+.codebase-memory/
+
 # TODO files (updated for contributors task)
 TODO*.md
 
