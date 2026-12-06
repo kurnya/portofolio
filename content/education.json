@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e1",
+    "program": "S1 Sistem Informasi",
+    "years": "2022 – 2026",
+    "title": "Perguruan Tinggi",
+    "school": "Universitas Muhammadiyah Pontianak",
+    "status": "Lulus",
+    "note": "Diwisuda 17 September 2026 · IPK 3,98"
+  },
+  {
+    "id": "e2",
+    "program": "Teknik Pemesinan",
+    "years": "2019 – 2021",
+    "title": "Sekolah Menengah Kejuruan",
+    "school": "SMK SMTI Pontianak",
+    "status": "",
+    "note": ""
+  },
+  {
+    "id": "e3",
+    "program": "SMP Negeri 1 Sungai Raya",
+    "years": "2017 – 2019",
+    "title": "Sekolah Menengah Pertama",
+    "school": "",
+    "status": "",
+    "note": ""
+  },
+  {
+    "id": "e4",
+    "program": "SDN 58 Sungai Raya",
+    "years": "2010 – 2017",
+    "title": "Sekolah Dasar",
+    "school": "",
+    "status": "",
+    "note": ""
+  }
+]

@@ -177,7 +177,6 @@ html{scroll-behavior:smooth}
 .cf-item:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
 .cf-cap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:8px}
 .cf-cap h3{font-size:32px}
-.cf-nav{display:flex;gap:10px}
 .rbtn{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--s1);color:var(--tx);display:grid;place-items:center;cursor:pointer;transition:all .2s}
 .rbtn:hover{background:var(--lime);color:#0A0A0F;border-color:var(--lime)}
 .dots{display:flex;gap:6px;justify-content:center;margin-top:28px}
@@ -383,3 +382,18 @@ html{scroll-behavior:smooth}
 .cbtn:focus-visible{outline-color:#0A0A0F}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero-copy .h-name{margin-top:28px}
+
+/* Pratinjau CMS (dev): sorot kartu yang sedang diedit, sembunyikan scrollbar di iframe */
+.cms-focus{outline:2px solid #C8F560;outline-offset:6px;border-radius:20px}
+.cms-preview{scrollbar-width:none}.cms-preview::-webkit-scrollbar{display:none}
+
+/* Slide: baris proyek bisa diseret dan berputar di HP; carousel sertifikat bisa digeser */
+.pcardg.clone{display:none}
+.pgrid.dragging{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.pgrid.dragging *{pointer-events:none}
+.cf{touch-action:pan-y;cursor:grab;user-select:none}
+.cf:active{cursor:grabbing}
+.cf-ctrl{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px}
+.cf-ctrl .dots{margin-top:0;gap:0}
+@media (max-width:760px){.pcardg.clone{display:flex}}
+@media (max-width:560px){.cf-ctrl{gap:4px}.cf-ctrl .dot{width:32px}}

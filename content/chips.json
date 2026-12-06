@@ -1,0 +1,26 @@
+[
+  {
+    "id": "c1",
+    "label": "React · Laravel",
+    "icon": "code",
+    "tone": "lime"
+  },
+  {
+    "id": "c2",
+    "label": "Rust · Tauri",
+    "icon": "lock",
+    "tone": "violet"
+  },
+  {
+    "id": "c3",
+    "label": "Otomasi",
+    "icon": "spark",
+    "tone": "lime"
+  },
+  {
+    "id": "c4",
+    "label": "Mahasiswa Berprestasi 2025",
+    "icon": "star",
+    "tone": "solid"
+  }
+]

@@ -53,7 +53,25 @@ export default function Lightbox({ project, images, onClose, onDetail }) {
     const dy = t.clientY - start.y;
     if (Math.abs(dx) > SWIPE_MIN && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
   };
+  // Seret dengan mouse juga mengganti gambar, seperti geser di layar sentuh.
+  const mouseRef = useRef(null);
+  const onPointerDown = (e) => {
+    if (e.pointerType === "mouse") mouseRef.current = { x: e.clientX, y: e.clientY, swiped: false };
+  };
+  const onPointerUp = (e) => {
+    const start = mouseRef.current;
+    if (!start || zoom) return;
+    const dx = e.clientX - start.x;
+    if (Math.abs(dx) > SWIPE_MIN && Math.abs(dx) > Math.abs(e.clientY - start.y)) {
+      start.swiped = true;
+      step(dx < 0 ? 1 : -1);
+    }
+  };
   const onStageClick = (e) => {
+    if (mouseRef.current?.swiped) {
+      mouseRef.current = null;
+      return;
+    }
     if (e.target.tagName === "IMG") setZoom((z) => !z);
   };
 
@@ -95,6 +113,8 @@ export default function Lightbox({ project, images, onClose, onDetail }) {
         className={`lb-stage ${zoom ? "on" : ""}`}
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
+        onPointerDown={onPointerDown}
+        onPointerUp={onPointerUp}
         onClick={onStageClick}
       >
         <div className="lb-slides">

@@ -1,9 +1,13 @@
 import { useEffect, useState } from "react";
 import Icon from "./Icons";
 
+export function mobileMenuLinks(navLinks) {
+  return navLinks.some((l) => l.href === "#contact") ? navLinks : [...navLinks, { href: "#contact", label: "Kontak" }];
+}
+
 export default function SiteHeader({ site, navLinks }) {
   const [open, setOpen] = useState(false);
-  const menuLinks = [...navLinks, { href: "#contact", label: "Kontak" }];
+  const menuLinks = mobileMenuLinks(navLinks);
 
   useEffect(() => {
     if (!open) return undefined;

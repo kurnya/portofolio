@@ -26,7 +26,7 @@ export default function ProjectModal({ project, hasGallery, onClose, onGallery }
 
         <div className="prow start">
           <span className="mono">{project.eyebrow}</span>
-          <span className={`pill ${statusClass(project.status)}`}>
+          <span className={`pill ${statusClass(project.status, project.statusTone)}`}>
             <i />
             {project.status}
           </span>

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "j1",
+    "role": "Product Development Specialist",
+    "company": "PT Burnian Nitya Lavanya",
+    "companyShort": "Burnian",
+    "division": "Qara'a",
+    "companyLogo": "images/company/logo-burnian.webp",
+    "divisionLogo": "images/company/logo-qaraa.webp",
+    "start": "",
+    "end": "",
+    "current": true
+  }
+]

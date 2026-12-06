@@ -1,0 +1,58 @@
+[
+  {
+    "id": "r1",
+    "title": "Virtual Exchange Fall Semester",
+    "issuer": "Asia University, Taiwan",
+    "year": "2023-2024",
+    "desc": "Program virtual exchange Fall Semester di Asia University, Taiwan.",
+    "image": "images/certificates/1.jpg"
+  },
+  {
+    "id": "r2",
+    "title": "IPK Tertinggi Program Studi",
+    "issuer": "Sistem Informasi",
+    "year": "2024",
+    "desc": "Peraih IPK tertinggi 3,95 Program Studi Sistem Informasi.",
+    "image": "images/certificates/4.jpg"
+  },
+  {
+    "id": "r3",
+    "title": "Juara Favorit Gagasan Kreatif",
+    "issuer": "Pilmapres",
+    "year": "2024",
+    "desc": "Penghargaan Juara Favorit Gagasan Kreatif Pilmapres.",
+    "image": "images/certificates/6.jpg"
+  },
+  {
+    "id": "r4",
+    "title": "Juara Harapan 1",
+    "issuer": "Pilmapres",
+    "year": "2025",
+    "desc": "Penghargaan Juara Harapan 1 Pilmapres.",
+    "image": "images/certificates/7.jpg"
+  },
+  {
+    "id": "r5",
+    "title": "Student Exchange",
+    "issuer": "i-CATS University College and UNIMAS",
+    "year": "2025",
+    "desc": "Program student exchange ke i-CATS University College dan UNIMAS.",
+    "image": "images/certificates/2.jpg"
+  },
+  {
+    "id": "r6",
+    "title": "Guest Lecture on IoT in Agriculture",
+    "issuer": "i-CATS University College",
+    "year": "2025",
+    "desc": "Guest lecture bertema IoT in Agriculture di i-CATS University College.",
+    "image": "images/certificates/3.jpg"
+  },
+  {
+    "id": "r7",
+    "title": "Mahasiswa Berprestasi",
+    "issuer": "Universitas Muhammadiyah Pontianak",
+    "year": "2025",
+    "desc": "Penghargaan Mahasiswa Berprestasi Universitas Muhammadiyah Pontianak.",
+    "image": "images/certificates/5.jpg"
+  }
+]

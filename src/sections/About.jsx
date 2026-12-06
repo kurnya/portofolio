@@ -1,11 +1,11 @@
 import { useState } from "react";
+import Rich from "../components/Rich";
 import SectionHeading from "../components/SectionHeading";
 import { tiltHandlers } from "../hooks/useTilt";
 
-const HIGHLIGHT = "dashboard internal";
-
-function Summary({ text }) {
-  const at = text.indexOf(HIGHLIGHT);
+function Summary({ text, highlight }) {
+  const HIGHLIGHT = highlight;
+  const at = HIGHLIGHT ? text.indexOf(HIGHLIGHT) : -1;
   if (at < 0) return text;
   return (
     <>
@@ -52,31 +52,33 @@ function SkillCard({ skill, index }) {
   );
 }
 
-export default function About({ items, profile, skills }) {
+export default function About({ items, profile, skills, heading }) {
   const { work } = profile;
 
   return (
     <section id="about" className="sec">
       <div className="wrap">
         <SectionHeading index="01" label="Tentang">
-          Membangun produk digital yang <em>benar-benar dipakai.</em>
+          <Rich text={heading} />
         </SectionHeading>
 
         <div className="bento">
           <div className="tc b-lead" data-reveal="" {...tiltHandlers}>
             <span className="mono">Ringkasan</span>
             <p>
-              <Summary text={profile.summary} />
+              <Summary text={profile.summary} highlight={profile.highlightWord} />
             </p>
           </div>
 
           <div className="tc b-side" data-reveal="" {...tiltHandlers}>
             <div className="prow">
               <span className="mono">Pekerjaan saat ini</span>
-              <span className="pill live">
-                <i />
-                Aktif
-              </span>
+              {work.active ? (
+                <span className="pill live">
+                  <i />
+                  Aktif
+                </span>
+              ) : null}
             </div>
             <div className="work-logos">
               <div className="wl">
@@ -103,7 +105,7 @@ export default function About({ items, profile, skills }) {
           </div>
 
           {items.map((item, i) => (
-            <div key={item.title} className="tc b-third" data-reveal="" {...tiltHandlers}>
+            <div key={item.id} className="tc b-third" data-reveal="" {...tiltHandlers}>
               <div className="ic">
                 <span className="mono" style={{ color: "#C8F560" }}>
                   {String(i + 1).padStart(2, "0")}
@@ -117,7 +119,7 @@ export default function About({ items, profile, skills }) {
 
         <div className="skills">
           {skills.map((skill, i) => (
-            <SkillCard key={skill.name} skill={skill} index={i} />
+            <SkillCard key={skill.id} skill={skill} index={i} />
           ))}
         </div>
       </div>

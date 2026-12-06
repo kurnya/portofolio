@@ -1,0 +1,344 @@
+[
+  {
+    "id": "p1",
+    "title": "Fintrack",
+    "category": "internal",
+    "status": "Server Lokal",
+    "eyebrow": "Sistem Internal",
+    "highlight": "Aplikasi internal untuk pencatatan uang keluar perusahaan secara terstruktur.",
+    "description": "Fintrack adalah aplikasi Laravel + TailwindCSS untuk pencatatan uang keluar perusahaan, histori transaksi, dan laporan kas keluar. Aplikasi ini berjalan di jaringan internal customer sehingga akses publik tidak tersedia.",
+    "impact": "Membantu pencatatan kas keluar internal agar transaksi, histori, dan laporan lebih mudah ditelusuri oleh admin.",
+    "note": "Aplikasi hanya dapat diakses melalui jaringan internal customer.",
+    "tags": [
+      "Laravel",
+      "Tailwind CSS",
+      "MySQL",
+      "Internal App"
+    ],
+    "links": [],
+    "gallery": [
+      "images/Fintrack/Fintrack (1).png",
+      "images/Fintrack/Fintrack (2).png",
+      "images/Fintrack/Fintrack (3).png",
+      "images/Fintrack/Fintrack (4).png",
+      "images/Fintrack/Fintrack (5).png",
+      "images/Fintrack/Fintrack (6).png"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "p2",
+    "title": "Website Monitoring Cuaca",
+    "category": "web",
+    "status": "Online",
+    "eyebrow": "Monitoring",
+    "highlight": "Aplikasi monitoring cuaca real-time dengan tampilan yang ringan dan jelas.",
+    "description": "Website interaktif untuk menampilkan data cuaca real-time dari API BMKG. Tampilan dibuat ringan agar cepat dibaca dan dipantau.",
+    "impact": "Memudahkan pemantauan informasi cuaca real-time melalui halaman yang cepat dibuka dan mudah dipahami.",
+    "note": "Source code belum tersedia untuk publik.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "API"
+    ],
+    "links": [
+      {
+        "label": "Lihat Demo",
+        "href": "https://stamar-pontianak.devbmkg.my.id/monitoring"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p3",
+    "title": "Web Jadwal Satpam PT Oscarmas",
+    "category": "web",
+    "status": "Online",
+    "eyebrow": "Sistem Internal",
+    "highlight": "Aplikasi jadwal satpam yang cepat dibuka dan mudah diekspor ke PDF.",
+    "description": "Website sederhana untuk menampilkan jadwal satpam di PT Oscarmas. Hasil jadwal bisa diekspor ke PDF untuk kebutuhan internal.",
+    "impact": "Mengurangi pekerjaan manual dalam membagikan jadwal karena data bisa dilihat online dan diekspor ke PDF.",
+    "note": "",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PDF"
+    ],
+    "links": [
+      {
+        "label": "Lihat Demo",
+        "href": "https://kurnya.github.io/SISKOWAL/"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/SISKOWAL"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p4",
+    "title": "CatatKas",
+    "category": "web",
+    "status": "Open Source",
+    "eyebrow": "PWA Finance App",
+    "highlight": "Aplikasi PWA untuk mencatat pemasukan, pengeluaran, dan saldo kas harian.",
+    "description": "CatatKas adalah aplikasi Progressive Web App untuk pencatatan kas pribadi dengan transaksi pemasukan dan pengeluaran, statistik bulanan, grafik pengeluaran, kategori, subkategori, metode pembayaran, serta backup data JSON/CSV. Data disimpan secara lokal di perangkat sehingga aplikasi ringan dan praktis dipakai.",
+    "impact": "Membantu pengguna memantau arus kas harian, melihat ringkasan bulanan, dan menjaga data keuangan tetap bisa dicadangkan.",
+    "note": "",
+    "tags": [
+      "PWA",
+      "JavaScript",
+      "LocalStorage",
+      "Finance App",
+      "Open Source"
+    ],
+    "links": [
+      {
+        "label": "Lihat Demo",
+        "href": "https://kurnya.github.io/CatatKas/"
+      },
+      {
+        "label": "Download APK",
+        "href": "https://github.com/kurnya/CatatKas/releases/download/v1.1.1/catatkas-android.apk"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p5",
+    "title": "Bot WhatsApp Grup Komunitas",
+    "category": "automation",
+    "status": "Aktif",
+    "eyebrow": "Chat Automation",
+    "highlight": "Bot WhatsApp komunitas dengan command yang fleksibel per grup dan otomatis.",
+    "description": "Bot WhatsApp untuk grup komunitas dengan whitelist grup dan menu command otomatis. Fitur ini mencakup stiker, unduhan MP3 ringan, auto reconnect, dan cleanup file sementara.",
+    "impact": "Membantu admin komunitas menyediakan fitur otomatis tanpa perlu interaksi manual berulang.",
+    "note": "Bot digunakan untuk kebutuhan internal komunitas.",
+    "tags": [
+      "JavaScript",
+      "WhatsApp Bot",
+      "Automation",
+      "Guild"
+    ],
+    "links": [],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p6",
+    "title": "Bot Backup Foto Mutasi Security Oscarmas",
+    "category": "automation",
+    "status": "Aktif",
+    "eyebrow": "Automation Internal",
+    "highlight": "Bot WhatsApp untuk mencadangkan foto bukti mutasi secara otomatis dan terstruktur.",
+    "description": "Bot internal untuk Tim Security PT Oscarmas Pontianak yang menerima foto bukti mutasi dari grup WhatsApp, mengonversinya ke format WebP, lalu menyimpannya secara otomatis ke Google Drive berdasarkan tahun, bulan, dan hari. Setiap backup juga dicatat ke Google Sheets lengkap dengan waktu, keterangan, dan tautan file.",
+    "impact": "Mengurangi pekerjaan backup manual dan membantu tim menemukan kembali bukti mutasi melalui penyimpanan serta pencatatan yang lebih teratur.",
+    "note": "Bot digunakan untuk kebutuhan internal Tim Security PT Oscarmas Pontianak.",
+    "tags": [
+      "Node.js",
+      "WhatsApp Bot",
+      "Google Drive",
+      "Google Sheets",
+      "Sharp",
+      "Automation"
+    ],
+    "links": [],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p7",
+    "title": "Sistem Mutasi Sparepart Oscarmas",
+    "category": "internal",
+    "status": "Aktif",
+    "eyebrow": "Google Apps Script",
+    "highlight": "Sistem pencatatan pengambilan dan pengantaran sparepart berbasis scan.",
+    "description": "Sistem internal untuk Tim Security PT Oscarmas Pontianak yang mencatat mutasi pengambilan dan pengantaran barang sparepart. Setiap ekspedisi wajib melakukan scan terlebih dahulu sebelum mengambil atau mengantarkan barang, sehingga data mutasi dapat tercatat dengan lebih teratur dan mudah ditelusuri.",
+    "impact": "Membantu memastikan setiap pergerakan sparepart memiliki catatan yang jelas serta mengurangi risiko barang keluar atau masuk tanpa dokumentasi.",
+    "note": "Sistem digunakan untuk kebutuhan internal Tim Security PT Oscarmas Pontianak.",
+    "tags": [
+      "Google Apps Script",
+      "Google Sheets",
+      "Scan Workflow",
+      "Automation",
+      "Internal System"
+    ],
+    "links": [
+      {
+        "label": "Buka Apps Script",
+        "href": "https://script.google.com/u/0/home/projects/1kvDM2Te31_pC4XZxzT1eXYHuelrtD6dEyJGNGVwI27Y4MnLnpFwAN8gh/edit"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p8",
+    "title": "Novelku",
+    "category": "web",
+    "status": "Online",
+    "eyebrow": "Web Download",
+    "highlight": "Website unduhan novel fan translation dengan tampilan sederhana dan rapi.",
+    "description": "Novelku adalah website untuk unduhan novel hasil fan translation. Tampilan dibuat sederhana agar pengguna mudah menemukan dan mengakses bacaan.",
+    "impact": "Menyediakan pengalaman browsing yang sederhana untuk pembaca agar konten lebih cepat ditemukan.",
+    "note": "",
+    "tags": [
+      "Website",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "links": [
+      {
+        "label": "Lihat Website",
+        "href": "https://www.novelku.biz.id/"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/novelku"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p9",
+    "title": "Rahsa",
+    "category": "desktop",
+    "status": "Release Tersedia",
+    "eyebrow": "Password Manager",
+    "highlight": "Password manager lokal untuk Windows + Chrome dengan login satu klik.",
+    "description": "Rahsa adalah password manager lokal untuk Windows dan Chrome, dibangun dengan Tauri 2 (Rust + React) dan ekstensi Chrome Manifest V3. Vault dienkripsi dengan Argon2id + XChaCha20-Poly1305, mendukung banyak akun per situs, tombol Masuk yang otomatis mengisi dan login, ganti akun otomatis, generator password, backup terenkripsi, serta kunci otomatis. Password hanya diisi di alamat https yang terdaftar persis sehingga tahan phishing, tanpa server, cloud, maupun kode jaringan.",
+    "impact": "Mempercepat login ke sistem dengan banyak akun per situs, misalnya web kampus atau kantor, tanpa menyimpan password di catatan atau Excel.",
+    "note": "",
+    "tags": [
+      "Rust",
+      "Tauri",
+      "React",
+      "TypeScript",
+      "Chrome Extension",
+      "Kriptografi"
+    ],
+    "links": [
+      {
+        "label": "Download",
+        "href": "https://github.com/kurnya/Rahsa/releases/latest"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/Rahsa"
+      }
+    ],
+    "gallery": [
+      "images/Rahsa/main-dark.png",
+      "images/Rahsa/main-light.png",
+      "images/Rahsa/card-menu.png",
+      "images/Rahsa/settings.png"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "p10",
+    "title": "Kyron — Auto Clicker",
+    "category": "desktop",
+    "status": "Release Tersedia",
+    "eyebrow": "Desktop App",
+    "highlight": "Aplikasi auto clicker desktop modern dengan rilis .exe yang siap dipakai.",
+    "description": "Kyron adalah aplikasi auto clicker desktop berbasis Python dengan antarmuka modern. Aplikasi ini memiliki manajemen script, randomizer klik, dan rilis Windows yang siap dipakai.",
+    "impact": "Membuat proses klik berulang lebih mudah dikontrol lewat script, randomizer, dan paket rilis Windows.",
+    "note": "",
+    "tags": [
+      "Python",
+      "Tkinter",
+      "Desktop App",
+      "Automation"
+    ],
+    "links": [
+      {
+        "label": "Download",
+        "href": "https://github.com/kurnya/Kyron/releases"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/Kyron"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p11",
+    "title": "Localix",
+    "category": "desktop",
+    "status": "Release Tersedia",
+    "eyebrow": "Desktop App",
+    "highlight": "Manajer server lokal Windows dengan dashboard status yang terpusat dan rapi.",
+    "description": "Localix adalah aplikasi desktop Windows untuk mengelola server lokal dengan kontrol Apache dan MySQL. Fitur utamanya mencakup dashboard status, pemindaian project, Virtual Host, dan log viewer.",
+    "impact": "Menyatukan kontrol server lokal ke satu dashboard agar proses menjalankan project lokal lebih cepat dan terpantau.",
+    "note": "",
+    "tags": [
+      "Desktop App",
+      "Local Server",
+      "Apache",
+      "MySQL",
+      "PHP"
+    ],
+    "links": [
+      {
+        "label": "Download",
+        "href": "https://github.com/kurnya/Localix/releases"
+      },
+      {
+        "label": "Source Code",
+        "href": "https://github.com/kurnya/Localix"
+      }
+    ],
+    "gallery": [],
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "p12",
+    "title": "Klinik Billing System",
+    "category": "internal",
+    "status": "Server Lokal",
+    "eyebrow": "Full System",
+    "highlight": "Sistem klinik lengkap dengan tampilan yang siap ditinjau melalui galeri.",
+    "description": "Sistem informasi klinik untuk manajemen data pasien, rekam medis, dan billing. Fitur lengkapnya mendukung kebutuhan operasional klinik sehari-hari.",
+    "impact": "Merapikan alur data pasien, rekam medis, dan billing dalam satu sistem yang bisa ditinjau lewat galeri.",
+    "note": "Aplikasi berjalan di lokal server. Screenshot ditampilkan di galeri proyek.",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Tailwind CSS"
+    ],
+    "links": [],
+    "gallery": [
+      "images/clinic/Cuplikan layar 2026-03-15 194358.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194412.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194446.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194458.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194511.png",
+      "images/clinic/Cuplikan layar 2026-03-15 194538.png"
+    ],
+    "featured": true,
+    "published": true
+  }
+]

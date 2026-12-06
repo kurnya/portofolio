@@ -1,0 +1,27 @@
+[
+  {
+    "id": "s1",
+    "label": "Server Lokal",
+    "tone": "netral"
+  },
+  {
+    "id": "s2",
+    "label": "Online",
+    "tone": "live"
+  },
+  {
+    "id": "s3",
+    "label": "Open Source",
+    "tone": "rel"
+  },
+  {
+    "id": "s4",
+    "label": "Aktif",
+    "tone": "live"
+  },
+  {
+    "id": "s5",
+    "label": "Release Tersedia",
+    "tone": "rel"
+  }
+]

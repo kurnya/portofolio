@@ -1,0 +1,14 @@
+[
+  {
+    "id": "t1",
+    "label": "GitHub",
+    "href": "https://github.com/kurnya",
+    "icon": "github"
+  },
+  {
+    "id": "t2",
+    "label": "WhatsApp",
+    "href": "https://wa.me/6289520786464",
+    "icon": "whatsapp"
+  }
+]

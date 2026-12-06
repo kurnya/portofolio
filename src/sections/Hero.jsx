@@ -5,7 +5,7 @@ import ParticleSphere from "../components/ParticleSphere";
 
 const CHIP_STROKE = { lime: "#C8F560", violet: "#A594FF", solid: "currentColor" };
 
-export default function Hero({ profile, projectCount, certificateCount, tools }) {
+export default function Hero({ profile, projectCount, certificateCount, tools, texts }) {
   const pointer = useRef({ x: 0, y: 0 });
   const tiltRef = useRef(null);
   const { work, graduation, chips = [] } = profile;
@@ -42,10 +42,10 @@ export default function Hero({ profile, projectCount, certificateCount, tools })
           <p className="h-text">{profile.headline}</p>
           <div className="h-actions">
             <a className="btn btn-p" href="#projects">
-              Lihat Proyek <Icon name="arrowRight" />
+              {texts.ctaPrimary} <Icon name="arrowRight" />
             </a>
             <a className="btn btn-g" href="#contact">
-              Hubungi Saya
+              {texts.ctaSecondary}
             </a>
           </div>
           <div className="metrics">
@@ -84,7 +84,7 @@ export default function Hero({ profile, projectCount, certificateCount, tools })
                 </div>
               </div>
               {chips.map((chip, i) => (
-                <div key={chip.label} className={`chipz cz${i + 1}`}>
+                <div key={chip.id} className={`chipz cz${i + 1}`}>
                   <Icon name={chip.icon} size={16} stroke={CHIP_STROKE[chip.tone]} />
                   {chip.label}
                 </div>

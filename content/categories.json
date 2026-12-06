@@ -1,0 +1,22 @@
+[
+  {
+    "id": "k1",
+    "slug": "web",
+    "label": "Web"
+  },
+  {
+    "id": "k2",
+    "slug": "internal",
+    "label": "Sistem Internal"
+  },
+  {
+    "id": "k3",
+    "slug": "desktop",
+    "label": "Desktop"
+  },
+  {
+    "id": "k4",
+    "slug": "automation",
+    "label": "Otomasi"
+  }
+]

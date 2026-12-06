@@ -1,0 +1,42 @@
+[
+  {
+    "id": "g1",
+    "name": "Frontend",
+    "tools": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "id": "g2",
+    "name": "Backend",
+    "tools": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "REST API"
+    ]
+  },
+  {
+    "id": "g3",
+    "name": "Desktop App",
+    "tools": [
+      "Python",
+      "Tkinter",
+      "Rust · Tauri",
+      "Otomasi"
+    ]
+  },
+  {
+    "id": "g4",
+    "name": "Mobile & ML",
+    "tools": [
+      "Flutter",
+      "Machine Learning",
+      "Data Processing"
+    ]
+  }
+]

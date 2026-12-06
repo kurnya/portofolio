@@ -1,11 +1,12 @@
+import Rich from "../components/Rich";
 import SectionHeading from "../components/SectionHeading";
 
-export default function Education({ items }) {
+export default function Education({ items, heading }) {
   return (
     <section id="education" className="sec">
       <div className="wrap">
         <SectionHeading index="02" label="Pendidikan">
-          Perjalanan <em>belajar.</em>
+          <Rich text={heading} />
         </SectionHeading>
 
         <div className="tl" data-reveal="">
@@ -13,7 +14,7 @@ export default function Education({ items }) {
             const current = Boolean(item.status);
             const detail = [item.school, item.note].filter(Boolean);
             return (
-              <div key={item.program} className={`tl-item ${current ? "now" : ""}`}>
+              <div key={item.id} className={`tl-item ${current ? "now" : ""}`}>
                 <span className={`pill ${current ? "live" : ""}`}>
                   {current ? <i /> : null}
                   {current ? `${item.years} · ${item.status}` : item.years}

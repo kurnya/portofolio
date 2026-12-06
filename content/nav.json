@@ -1,0 +1,27 @@
+[
+  {
+    "id": "n1",
+    "href": "#about",
+    "label": "Tentang"
+  },
+  {
+    "id": "n2",
+    "href": "#education",
+    "label": "Pendidikan"
+  },
+  {
+    "id": "n3",
+    "href": "#projects",
+    "label": "Proyek"
+  },
+  {
+    "id": "n4",
+    "href": "#certificates",
+    "label": "Prestasi"
+  },
+  {
+    "id": "n5",
+    "href": "#contact",
+    "label": "Kontak"
+  }
+]

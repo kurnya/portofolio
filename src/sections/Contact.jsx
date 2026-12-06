@@ -1,6 +1,6 @@
 import Icon from "../components/Icons";
 
-export default function Contact({ site, profile, links }) {
+export default function Contact({ site, profile, links, heading }) {
   return (
     <section id="contact" className="wrap">
       <div className="contact" data-reveal="">
@@ -15,7 +15,7 @@ export default function Contact({ site, profile, links }) {
           </div>
         </div>
         <span className="mono">05 — Kontak</span>
-        <h2 style={{ marginTop: 20 }}>Punya ide project? Ayo bangun bareng.</h2>
+        <h2 style={{ marginTop: 20 }}>{heading}</h2>
         <div className="c-row">
           <a className="cbtn" href={`mailto:${profile.email}`}>
             <Icon name="mail" />
